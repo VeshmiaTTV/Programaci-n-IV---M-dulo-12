@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "pais": "Panamá",
+    "codigo_pais": "PA",
+    "indicador": "SH.IMM.MEAS",
+    "descripcion": "Inmunización contra el sarampión (% de niños de 12 a 23 meses)",
+    "unidad": "% de niños de 12 a 23 meses",
+    "fuente": "Banco Mundial, Indicadores del Desarrollo Mundial (WDI); datos de OMS/UNICEF",
+    "licencia": "CC BY-4.0"
+  },
+  "registros": [
+    {
+      "anio": 2000,
+      "valor": 97
+    },
+    {
+      "anio": 2001,
+      "valor": 95
+    },
+    {
+      "anio": 2002,
+      "valor": 95
+    },
+    {
+      "anio": 2003,
+      "valor": 95
+    },
+    {
+      "anio": 2004,
+      "valor": 97
+    },
+    {
+      "anio": 2005,
+      "valor": 99
+    },
+    {
+      "anio": 2006,
+      "valor": 95
+    },
+    {
+      "anio": 2020,
+      "valor": 80
+    },
+    {
+      "anio": 2023,
+      "valor": 88
+    },
+    {
+      "anio": 2024,
+      "valor": 93
+    }
+  ]
+}
